@@ -6,9 +6,11 @@ This file records user-visible and repository-governance changes.
 
 ### Added
 
-- README links to the public TRON2 task datasets on Hugging Face
-  (`limxdynamics/Tron2-openpi-datasets`, LeRobot v2.1, CC BY 4.0), with a
-  badge and a download example in the training section.
+- README links to the public TRON2 task datasets on Hugging Face, one
+  repository per task (`limxdynamics/tron2-candy`, `tron2-clothes`,
+  `tron2-desktop-clean`, `tron2-sort-fruits`, `tron2-banana`,
+  `tron2-chassis`; LeRobot v2.1, CC BY 4.0), with a badge and a download
+  example in the training section.
 - README demo: real-robot footage of TRON2 folding a T-shirt (Cloth task) and
   handing candy to empty hands (Candy task), as 2× GIFs and MP4s under
   `docs/media/`.

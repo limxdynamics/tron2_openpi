@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11-3776AB)](.python-version)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Models on Hugging Face](https://img.shields.io/badge/Hugging%20Face-models-FFD21E)](https://huggingface.co/limxdynamics/tron2-openpi-models)
-[![Datasets on Hugging Face](https://img.shields.io/badge/Hugging%20Face-datasets-FFD21E)](https://huggingface.co/datasets/limxdynamics/Tron2-openpi-datasets)
+[![Datasets on Hugging Face](https://img.shields.io/badge/Hugging%20Face-datasets-FFD21E)](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)
 [![Models on ModelScope](https://img.shields.io/badge/ModelScope-models-624AFF)](https://modelscope.cn/models/limxdynamics/tron2-openpi-models)
 [![Runtime: tron2_env](https://img.shields.io/badge/runtime-tron2__env-0A7BBB)](https://github.com/limxdynamics/tron2_env)
 [![Fork of Physical-Intelligence/openpi](https://img.shields.io/badge/fork%20of-Physical--Intelligence%2Fopenpi-2f6feb)](https://github.com/Physical-Intelligence/openpi)
@@ -98,7 +98,7 @@ transform、部署配置模板和 TRON2 真机客户端示例。
 
 - 模型权重和 checkpoint 目录。
 - 训练数据集、评测数据集、日志或 benchmark 结果。公开的 TRON2 任务数据集单独发布在
-  [Hugging Face](https://huggingface.co/datasets/limxdynamics/Tron2-openpi-datasets)。
+  [Hugging Face](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)，每个任务一个仓库。
 - 私有 `.local.yaml` 部署文件。
 - 凭据、真实相机序列号、客户数据或私有本地部署配置。
 - 尚未开发完成的 low-level 机器人 transport。
@@ -397,11 +397,14 @@ RTC client 会先 warmup 模型并填充 action queue；运行中会在短暂观
 cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 ```
 
-如果想直接用我们的数据，[Tron2-openpi-datasets](https://huggingface.co/datasets/limxdynamics/Tron2-openpi-datasets) 提供 6 个 TRON2 任务数据集
-（递糖果、叠衣服、整理桌面、水果分拣、香蕉抓放、底盘清扫地面），LeRobot v2.1 格式，
-按 CC BY 4.0 免费使用。只下载需要的子集即可，例如
-`hf download limxdynamics/Tron2-openpi-datasets --repo-type dataset --include "candy5156/*" --local-dir /path/to/datasets`，
-然后把文件夹名（`candy5156`）作为 `repo_id`。
+如果想直接用我们的数据，Hugging Face 上有 6 个 TRON2 任务数据集，LeRobot v2.1 格式，
+按 CC BY 4.0 免费使用，每个任务一个仓库：
+[递糖果](https://huggingface.co/datasets/limxdynamics/tron2-candy)、[叠衣服](https://huggingface.co/datasets/limxdynamics/tron2-clothes)、
+[整理桌面](https://huggingface.co/datasets/limxdynamics/tron2-desktop-clean)、[水果分拣](https://huggingface.co/datasets/limxdynamics/tron2-sort-fruits)、
+[香蕉抓放](https://huggingface.co/datasets/limxdynamics/tron2-banana)、[底盘清扫地面](https://huggingface.co/datasets/limxdynamics/tron2-chassis)。
+每个仓库都是完整的 LeRobot 数据集，下载需要的那个即可，例如
+`hf download limxdynamics/tron2-candy --repo-type dataset --local-dir $HF_LEROBOT_HOME/limxdynamics/tron2-candy`，
+然后把 `limxdynamics/tron2-candy` 作为 `repo_id`。
 
 修改 `configs/train/tron2_tasks/my_task.yaml` 后，先把 LeRobot 数据集根目录指向你
 自己的数据集目录。如果 `repo_id: my_dataset`，通常需要存在

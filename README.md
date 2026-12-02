@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11-3776AB)](.python-version)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Models on Hugging Face](https://img.shields.io/badge/Hugging%20Face-models-FFD21E)](https://huggingface.co/limxdynamics/tron2-openpi-models)
-[![Datasets on Hugging Face](https://img.shields.io/badge/Hugging%20Face-datasets-FFD21E)](https://huggingface.co/datasets/limxdynamics/Tron2-openpi-datasets)
+[![Datasets on Hugging Face](https://img.shields.io/badge/Hugging%20Face-datasets-FFD21E)](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)
 [![Models on ModelScope](https://img.shields.io/badge/ModelScope-models-624AFF)](https://modelscope.cn/models/limxdynamics/tron2-openpi-models)
 [![Runtime: tron2_env](https://img.shields.io/badge/runtime-tron2__env-0A7BBB)](https://github.com/limxdynamics/tron2_env)
 [![Fork of Physical-Intelligence/openpi](https://img.shields.io/badge/fork%20of-Physical--Intelligence%2Fopenpi-2f6feb)](https://github.com/Physical-Intelligence/openpi)
@@ -106,7 +106,7 @@ The robot client imports the sibling [`tron2_env`](https://github.com/limxdynami
 - Model weights and checkpoint directories.
 - Training datasets, evaluation datasets, logs, or benchmark results. The
   public TRON2 task datasets are published separately on
-  [Hugging Face](https://huggingface.co/datasets/limxdynamics/Tron2-openpi-datasets).
+  [Hugging Face](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83), one repository per task.
 - Private `.local.yaml` deployment files.
 - Credentials, real camera serial numbers, customer data, or private local
   deployment profiles.
@@ -418,12 +418,18 @@ For public task configs, prefer the YAML entry point instead of editing
 cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 ```
 
-To start from our data, [Tron2-openpi-datasets](https://huggingface.co/datasets/limxdynamics/Tron2-openpi-datasets) provides six TRON2
-task datasets in LeRobot v2.1 format (candy, cloth, desktop, fruit sorting,
-banana and floor cleaning), free under CC BY 4.0. Download only the subset you
-need, for example `hf download limxdynamics/Tron2-openpi-datasets --repo-type
-dataset --include "candy5156/*" --local-dir /path/to/datasets`, and use the
-folder name (`candy5156`) as `repo_id`.
+To start from our data, six TRON2 task datasets are on Hugging Face in
+LeRobot v2.1 format, free under CC BY 4.0, one repository per task:
+[tron2-candy](https://huggingface.co/datasets/limxdynamics/tron2-candy),
+[tron2-clothes](https://huggingface.co/datasets/limxdynamics/tron2-clothes),
+[tron2-desktop-clean](https://huggingface.co/datasets/limxdynamics/tron2-desktop-clean),
+[tron2-sort-fruits](https://huggingface.co/datasets/limxdynamics/tron2-sort-fruits),
+[tron2-banana](https://huggingface.co/datasets/limxdynamics/tron2-banana) and
+[tron2-chassis](https://huggingface.co/datasets/limxdynamics/tron2-chassis). Each repository is a complete LeRobot
+dataset; download the one you need, for example
+`hf download limxdynamics/tron2-candy --repo-type dataset --local-dir
+$HF_LEROBOT_HOME/limxdynamics/tron2-candy`, and use `limxdynamics/tron2-candy`
+as `repo_id`.
 
 Edit `configs/train/tron2_tasks/my_task.yaml`, then point LeRobot at your dataset
 root. If `repo_id: my_dataset`, the dataset should normally be available under
