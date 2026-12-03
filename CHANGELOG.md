@@ -4,6 +4,11 @@ This file records user-visible and repository-governance changes.
 
 ## Unreleased
 
+## [1.0.0] — 2026-12-03
+
+First tagged release. It covers everything published since the repository went
+public in July 2026.
+
 ### Added
 
 - README links to the public TRON2 task datasets on Hugging Face, one
