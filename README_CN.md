@@ -404,7 +404,9 @@ cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 [香蕉抓放](https://huggingface.co/datasets/limxdynamics/tron2-banana)、[底盘清扫地面](https://huggingface.co/datasets/limxdynamics/tron2-chassis)。
 每个仓库都是完整的 LeRobot 数据集，下载需要的那个即可，例如
 `hf download limxdynamics/tron2-candy --repo-type dataset --local-dir $HF_LEROBOT_HOME/limxdynamics/tron2-candy`，
-然后把 `limxdynamics/tron2-candy` 作为 `repo_id`。
+然后把 `limxdynamics/tron2-candy` 作为 `repo_id`。数据集动辄几十 GB，下载前可以先用 LeRobot 的数据集查看器
+在浏览器里看回放，例如[递糖果](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-candy/episode_0)、[叠衣服](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-clothes/episode_0)，
+每个数据集卡片里都有对应的回放链接。
 
 修改 `configs/train/tron2_tasks/my_task.yaml` 后，先把 LeRobot 数据集根目录指向你
 自己的数据集目录。如果 `repo_id: my_dataset`，通常需要存在

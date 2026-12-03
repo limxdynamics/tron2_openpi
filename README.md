@@ -429,7 +429,10 @@ LeRobot v2.1 format, free under CC BY 4.0, one repository per task:
 dataset; download the one you need, for example
 `hf download limxdynamics/tron2-candy --repo-type dataset --local-dir
 $HF_LEROBOT_HOME/limxdynamics/tron2-candy`, and use `limxdynamics/tron2-candy`
-as `repo_id`.
+as `repo_id`. To see what is in a dataset before downloading tens of gigabytes,
+watch its episodes in the browser with the LeRobot dataset viewer, for example
+[tron2-candy](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-candy/episode_0) or [tron2-clothes](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-clothes/episode_0);
+every dataset card links its own.
 
 Edit `configs/train/tron2_tasks/my_task.yaml`, then point LeRobot at your dataset
 root. If `repo_id: my_dataset`, the dataset should normally be available under
