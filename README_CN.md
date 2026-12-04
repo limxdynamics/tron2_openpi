@@ -44,6 +44,15 @@ transform、部署配置模板和 TRON2 真机客户端示例。
 <p align="center"><sub>逐际动力真机实拍，全自主运行。两个任务都在下方
 <a href="#示例任务与公开资源">示例任务与公开资源</a>表格里。</sub></p>
 
+**6 个任务的训练数据，可在浏览器里直接看回放。** 这些是人工遥操作采集的真机示教数据
+（1.3 万余条轨迹，CC BY 4.0），不是策略自主运行：
+[递糖果](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-candy/episode_0) ·
+[叠衣服](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-clothes/episode_0) ·
+[整理桌面](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-desktop-clean/episode_0) ·
+[水果分拣](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-sort-fruits/episode_0) ·
+[香蕉放盘](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-banana/episode_0) ·
+[移动扫地](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-chassis/episode_0)
+
 ## 亮点
 
 - **pi0 / pi0.5 跑在真机上。** 沿用 OpenPI 的策略服务和模型栈，通过 policy transform 和部署配置接入 TRON2。
