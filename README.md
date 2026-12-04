@@ -47,15 +47,6 @@ deployment profiles.
 <p align="center"><sub>LimX Dynamics real-robot footage, fully autonomous. Both tasks are in the table under
 <a href="#example-tasks-and-public-resources">Example Tasks and Public Resources</a>.</sub></p>
 
-**Training data for six tasks, viewable in your browser.** These are teleoperated
-real-robot demonstrations (13,000+ episodes, CC BY 4.0), not autonomous runs:
-[Candy handover](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-candy/episode_0) ·
-[Cloth folding](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-clothes/episode_0) ·
-[Organize the desktop](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-desktop-clean/episode_0) ·
-[Fruit sorting](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-sort-fruits/episode_0) ·
-[Banana pick-and-place](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-banana/episode_0) ·
-[Clean the floor](https://lerobot-visualize-dataset.hf.space/limxdynamics/tron2-chassis/episode_0)
-
 ## Highlights
 
 - **pi0 / pi0.5 on a real robot.** OpenPI's policy serving and model stack, wired to TRON2 through policy transforms and deployment profiles.
