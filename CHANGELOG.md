@@ -4,6 +4,14 @@ This file records user-visible and repository-governance changes.
 
 ## Unreleased
 
+### Added
+
+- Added the `tron2-beans` TRON2 Bean Pouring dataset to the public task
+data list: 1,393 teleoperated demonstrations with BrainCo dexterous hands
+(615,383 frames, 5.7 hours at 30 fps; LeRobot v2.1, CC BY 4.0; 18.7 GB).
+Dataset: https://huggingface.co/datasets/limxdynamics/tron2-beans. Both
+READMEs now link all seven public TRON2 task datasets.
+
 ## [1.0.0] — 2026-12-03
 
 First tagged release. It covers everything published since the repository went

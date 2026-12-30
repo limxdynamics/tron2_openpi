@@ -418,13 +418,14 @@ For public task configs, prefer the YAML entry point instead of editing
 cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 ```
 
-To start from our data, six TRON2 task datasets are on Hugging Face in
+To start from our data, seven TRON2 task datasets are on Hugging Face in
 LeRobot v2.1 format, free under CC BY 4.0, one repository per task:
 [tron2-candy](https://huggingface.co/datasets/limxdynamics/tron2-candy),
 [tron2-clothes](https://huggingface.co/datasets/limxdynamics/tron2-clothes),
 [tron2-desktop-clean](https://huggingface.co/datasets/limxdynamics/tron2-desktop-clean),
 [tron2-sort-fruits](https://huggingface.co/datasets/limxdynamics/tron2-sort-fruits),
-[tron2-banana](https://huggingface.co/datasets/limxdynamics/tron2-banana) and
+[tron2-banana](https://huggingface.co/datasets/limxdynamics/tron2-banana),
+[tron2-beans](https://huggingface.co/datasets/limxdynamics/tron2-beans) and
 [tron2-chassis](https://huggingface.co/datasets/limxdynamics/tron2-chassis). Each repository is a complete LeRobot
 dataset; download the one you need, for example
 `hf download limxdynamics/tron2-candy --repo-type dataset --local-dir

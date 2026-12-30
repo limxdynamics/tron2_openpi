@@ -397,11 +397,11 @@ RTC client 会先 warmup 模型并填充 action queue；运行中会在短暂观
 cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 ```
 
-如果想直接用我们的数据，Hugging Face 上有 6 个 TRON2 任务数据集，LeRobot v2.1 格式，
+如果想直接用我们的数据，Hugging Face 上有 7 个 TRON2 任务数据集，LeRobot v2.1 格式，
 按 CC BY 4.0 免费使用，每个任务一个仓库：
 [递糖果](https://huggingface.co/datasets/limxdynamics/tron2-candy)、[叠衣服](https://huggingface.co/datasets/limxdynamics/tron2-clothes)、
 [整理桌面](https://huggingface.co/datasets/limxdynamics/tron2-desktop-clean)、[水果分拣](https://huggingface.co/datasets/limxdynamics/tron2-sort-fruits)、
-[香蕉抓放](https://huggingface.co/datasets/limxdynamics/tron2-banana)、[底盘清扫地面](https://huggingface.co/datasets/limxdynamics/tron2-chassis)。
+[香蕉抓放](https://huggingface.co/datasets/limxdynamics/tron2-banana)、[倒豆子](https://huggingface.co/datasets/limxdynamics/tron2-beans)、[底盘清扫地面](https://huggingface.co/datasets/limxdynamics/tron2-chassis)。
 每个仓库都是完整的 LeRobot 数据集，下载需要的那个即可，例如
 `hf download limxdynamics/tron2-candy --repo-type dataset --local-dir $HF_LEROBOT_HOME/limxdynamics/tron2-candy`，
 然后把 `limxdynamics/tron2-candy` 作为 `repo_id`。数据集动辄几十 GB，下载前可以先用 LeRobot 的数据集查看器
