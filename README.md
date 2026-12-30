@@ -50,7 +50,7 @@ deployment profiles.
 ## Highlights
 
 - **pi0 / pi0.5 on a real robot.** OpenPI's policy serving and model stack, wired to TRON2 through policy transforms and deployment profiles.
-- **Six public tasks with weights.** Candy, Cloth, Sort, Organize the Desktop, Bean Pouring and
+- **Public tasks with weights.** Candy, Cloth, Sort, Organize the Desktop, Bean Pouring and
   Clean the Floor, each with a user guide, published weights and a deploy profile — the next
   section has the links.
 - **Fine-tune a new task from one YAML file.** `scripts/train_tron2_task.py` plus `configs/train/tron2_tasks/example.yaml`.
@@ -418,7 +418,7 @@ For public task configs, prefer the YAML entry point instead of editing
 cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 ```
 
-To start from our data, seven TRON2 task datasets are on Hugging Face in
+To start from our data, TRON2 task datasets are on Hugging Face in
 LeRobot v2.1 format, free under CC BY 4.0, one repository per task:
 [tron2-candy](https://huggingface.co/datasets/limxdynamics/tron2-candy),
 [tron2-clothes](https://huggingface.co/datasets/limxdynamics/tron2-clothes),

@@ -47,7 +47,7 @@ transform、部署配置模板和 TRON2 真机客户端示例。
 ## 亮点
 
 - **pi0 / pi0.5 跑在真机上。** 沿用 OpenPI 的策略服务和模型栈，通过 policy transform 和部署配置接入 TRON2。
-- **6 个带权重的公开任务。** 抓糖果、叠衣服、分拣、桌面整理、倒豆子、清理地面，每个任务都有用户
+- **带权重的公开任务。** 抓糖果、叠衣服、分拣、桌面整理、倒豆子、清理地面，每个任务都有用户
   文档、公开权重和部署 profile，链接见下一节。
 - **一个 YAML 文件微调新任务。** `scripts/train_tron2_task.py` 配合 `configs/train/tron2_tasks/example.yaml`。
 - **平滑的实时执行。** RTC 客户端支持预热、观测超时恢复、队列诊断和可选的动作平滑。
@@ -397,7 +397,7 @@ RTC client 会先 warmup 模型并填充 action queue；运行中会在短暂观
 cp configs/train/tron2_tasks/example.yaml configs/train/tron2_tasks/my_task.yaml
 ```
 
-如果想直接用我们的数据，Hugging Face 上有 7 个 TRON2 任务数据集，LeRobot v2.1 格式，
+如果想直接用我们的数据，Hugging Face 上提供 TRON2 任务数据集，LeRobot v2.1 格式，
 按 CC BY 4.0 免费使用，每个任务一个仓库：
 [递糖果](https://huggingface.co/datasets/limxdynamics/tron2-candy)、[叠衣服](https://huggingface.co/datasets/limxdynamics/tron2-clothes)、
 [整理桌面](https://huggingface.co/datasets/limxdynamics/tron2-desktop-clean)、[水果分拣](https://huggingface.co/datasets/limxdynamics/tron2-sort-fruits)、
